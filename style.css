@@ -1,0 +1,58 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0; /* Remove margens padrão do navegador */
+    overflow: hidden; /* Evita barras de rolagem indesejadas */
+    position: relative; /* Base de posicionamento para elementos internos */
+}
+
+/* Nova regra para controlar a imagem de fundo */
+.background-image {
+    position: absolute; /* Retira a imagem do fluxo e permite sobreposição */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem cobrir a tela sem distorcer */
+    z-index: -1; /* Garante que a imagem fique ATRÁS da caixinha */
+}
+
+a {
+    text-decoration: none;
+    color: inherit; /* Faz o link herdar a cor definida no botão ou CSS */
+}
+
+.box {
+    font-size: 20px;
+    color: white;
+    height: 250px;
+    width: 350px;
+    border-radius: 10px;
+    background: #191919;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1; /* Garante que a caixinha fique na frente */
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: space-around;
+    height: 50px;
+    width: 150px;
+    align-items: center; /* Alinha os botões verticalmente */
+}
+
+button {
+    height: 30px;
+    width: 50px;
+    background: white;
+    border-radius: 5px;
+    color: blue;
+    font-weight: 600;
+    border: none; /* Remove a borda padrão do botão */
+    cursor: pointer; /* Adiciona o efeito de "mãozinha" ao passar o mouse */
+}
